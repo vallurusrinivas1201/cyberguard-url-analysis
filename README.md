@@ -1,17 +1,94 @@
-# React + Vite
+📌 CyberGuard – URL vs Non-URL Threat Analysis
+🚀 Project Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CyberGuard is a web-based threat analysis system that detects and evaluates potential cyber threats in messages. It focuses on analyzing URL-based and non-URL-based threats, computing risk scores, and presenting insights through interactive visualizations.
 
-Currently, two official plugins are available:
+🎯 Features
+🔍 Threat Detection
+Detects presence of URLs in messages
+Identifies suspicious keywords (e.g., urgent, password, login, bank, free, verify)
+Differentiates between URL vs Non-URL threats
+⚠️ Risk Score Engine
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Each message is assigned a risk score (0–100) based on:
 
-## React Compiler
+Base Score:
+Safe → 0
+Unknown → 10
+URL Presence → +40
+Suspicious Keywords → +15 each
+Score capped at 100
+📊 Data Visualization
+Pie Charts (Threat Distribution)
+Bar Charts (Threat Types)
+Line Charts (Trend Analysis)
+Radar Charts (Source Analysis)
+📋 Data Table
+Displays processed dataset
+Includes Risk Score column with color coding:
+🟢 Green → Low Risk (0–30)
+🟡 Yellow → Medium Risk (31–70)
+🔴 Red → High Risk (71–100)
+📤 Export Feature
+Export processed dataset as CSV file
+Useful for reporting and further analysis
+💡 Insights Section
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+AI-driven insights such as:
 
-## Expanding the ESLint configuration
+“Messages with URLs are more likely to be threats”
+“Top keywords triggering high risk”
+“Average risk score comparison (URL vs Non-URL)”
+🛠️ Tech Stack
+Frontend: React.js
+Build Tool: Vite
+Charts: Recharts / Chart.js
+Data Processing: JavaScript (Custom utilities)
+📂 Project Structure
+cyberguard/
+│── src/
+│   ├── components/
+│   │   ├── Charts/
+│   │   ├── DataTable.jsx
+│   │   ├── Insights.jsx
+│   │   └── DashboardOverview.jsx
+│   ├── utils/
+│   │   ├── dataProcessor.js
+│   │   └── urlDetector.js
+│   ├── data/
+│   │   └── sampleDataset.js
+│   └── App.jsx
+│
+│── public/
+│── README.md
+│── package.json
+⚙️ How It Works
+Upload or load dataset
+Data is cleaned and processed
+URL detection & keyword analysis applied
+Risk score calculated
+Data visualized and insights generated
+🧪 Verification
+✔ Risk score correctly computed (0–100)
+✔ URL vs Non-URL comparison working
+✔ CSV export functioning
+✔ Insights dynamically generated
+📌 Future Enhancements
+Machine Learning-based threat prediction
+Real-time SMS/URL scanning
+Backend integration (Node.js / Python)
+Deployment with live API
+🙌 Contribution
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-Added URL vs Non-URL threat analysis project with visualizations.
+Feel free to fork, improve, and contribute to this project.
+
+📎 Conclusion
+
+This project demonstrates end-to-end data analysis, combining:
+
+Data processing
+Risk evaluation
+Visualization
+Insight generation
+
+It provides a complete cybersecurity analytics workflow.
