@@ -1,0 +1,51 @@
+message_text,contains_url,threat_type,source
+"URGENT! Your bank account has been locked. Please verify your details at http://secure-update-login.com",Yes,Phishing,SMS
+"Hey, are we still on for dinner tonight at 8?",No,Safe,SMS
+"Congratulations! You've won a $1000 gift card. Click here to claim: https://win-prizes-now.net/claim",Yes,Spam,SMS
+"Your Amazon package delivery failed. Track your package: www.amzn-tracking-update.info",Yes,Phishing,SMS
+"Download our new app for free music! Visit http://malware-download-site.org/app.apk",Yes,Malware,App
+"Reminder: Team meeting at 10 AM tomorrow.",No,Safe,App
+"You have been specially selected for a personal loan of $50,000. Reply YES to apply.",No,Spam,SMS
+"Hello sir, please install this software patch to secure your device immediately.",No,Phishing,Call
+"Your Netflix subscription has expired. Update payment information here: https://netflix-update-billing.com",Yes,Phishing,SMS
+"Invest in Crypto now and get 500% returns in 1 day! Send coins to this address.",No,Spam,Call
+"Don't forget to buy milk on your way home.",No,Safe,SMS
+"Windows Defender alert: Virus detected. Call 1-800-FAKE-SUPPORT immedately.",No,Malware,Call
+"See this funny video of a cat falling over! http://bit.ly/funnycatvid123",Yes,Spam,App
+"Please review the attached document for the Q3 financial report.",No,Safe,App
+"Claim your IRS tax refund of $1400. Fill out this form: https://irs-refund-claim.gov.phish.com",Yes,Phishing,SMS
+"Is this your photo? I found it online www.pic-stealer-site.com/img321",Yes,Malware,App
+"Get a free iPhone 15! Just pay for shipping. Visit http://free-iphone-scam.net",Yes,Spam,SMS
+"Happy Birthday! Hope you have a great day.",No,Safe,SMS
+"Update your WhatsApp to the new Gold version! Link: http://wa-gold-update.com",Yes,Malware,SMS
+"Can you send me the presentation slides?",No,Safe,App
+"ATTENTION: Your password for Office365 will expire in 24 hours. Keep password: http://login-microsoft-auth.com",Yes,Phishing,Email
+"Are you available for a quick chat?",No,Safe,App
+"Your Apple ID has been locked for security reasons. Unlock here: https://apple-support-recover.info",Yes,Phishing,Email
+"Buy cheap Viagra, Cialis and more. No prescription needed. Visit www.meds-online-cheap.su",Yes,Spam,Email
+"Invoice #84729 attached for your review.",No,Malware,Email
+"Meeting moved to Room 4B.",No,Safe,SMS
+"Your PayPal account is restricted. Verify identity at http://paypal-resolution-center.net",Yes,Phishing,SMS
+"Urgent warning from USPS: Package stalled at sorting facility. Resolve via http://usps-redelivery.us",Yes,Phishing,SMS
+"Thanks for the update, see you tomorrow.",No,Safe,App
+"Your Google account was accessed from an unknown device. If this wasn't you, secure it: https://google-security-alert.news",Yes,Phishing,Email
+"Free steam keys giveaway for top games! Check out http://free-steam-keys-generator.ru",Yes,Malware,App
+"Can we reschedule our call to 3 PM?",No,Safe,SMS
+"You have 1 new voicemail from unknown caller. Listen now: http://voice-messages.net/msg-492",Yes,Malware,SMS
+"Important: Employee Handbook update. Please read and sign.",No,Safe,Email
+"Your auto warranty is about to expire. Press 1 to speak with a representative.",No,Spam,Call
+"Final Notice: Unpaid toll fee. Pay immediately at www.sunpass-toll-violation.com to avoid fines.",Yes,Phishing,SMS
+"Check out my new blog post on React hooks!",No,Safe,App
+"Download the latest Flash Player to view this content: http://flash-update.malicious.com",Yes,Malware,App
+"Your order has shipped. Tracking number #182394.",No,Safe,Email
+"Flash sale! 80% off all designer sunglasses. Shop now: http://rayban-discount-store.cc",Yes,Spam,SMS
+"Macy's: Thank you for your purchase. Not you? Call 888-555-0192 to cancel.",No,Phishing,SMS
+"Looking forward to the weekend trip!",No,Safe,SMS
+"Activate your new credit card online at https://chase-activation-portal.com",Yes,Phishing,Email
+"Bitcoin investment guide - guaranteed profit within days! Join our Telegram: http://t.me/crypto-scam",Yes,Spam,App
+"Please find the meeting agenda attached.",No,Safe,Email
+"Your Dropbox storage is full. Upgrade now for 50% less: http://dropbox-promo.co",Yes,Phishing,Email
+"Critical system update required. Please execute the attached script.",No,Malware,Email
+"Just confirming our lunch meeting at Noon.",No,Safe,SMS
+"Congrats! You have been randomly chosen to win an iPad. Click http://lucky-winner-draw.com/ipad",Yes,Spam,SMS
+"Flight DL392 is boarding at Gate B12.",No,Safe,SMS

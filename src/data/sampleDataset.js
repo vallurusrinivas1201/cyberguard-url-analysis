@@ -1,0 +1,22 @@
+export const sampleData = [
+  { message_text: "URGENT! Your bank account has been locked. Please verify your details at http://secure-update-login.com", contains_url: "Yes", threat_type: "Phishing", source: "SMS" },
+  { message_text: "Hey, are we still on for dinner tonight at 8?", contains_url: "No", threat_type: "Safe", source: "SMS" },
+  { message_text: "Congratulations! You've won a $1000 gift card. Click here to claim: https://win-prizes-now.net/claim", contains_url: "Yes", threat_type: "Spam", source: "SMS" },
+  { message_text: "Your Amazon package delivery failed. Track your package: www.amzn-tracking-update.info", contains_url: "Yes", threat_type: "Phishing", source: "SMS" },
+  { message_text: "Download our new app for free music! Visit http://malware-download-site.org/app.apk", contains_url: "Yes", threat_type: "Malware", source: "App" },
+  { message_text: "Reminder: Team meeting at 10 AM tomorrow.", contains_url: "No", threat_type: "Safe", source: "App" },
+  { message_text: "You have been specially selected for a personal loan of $50,000. Reply YES to apply.", contains_url: "No", threat_type: "Spam", source: "SMS" },
+  { message_text: "Hello sir, please install this software patch to secure your device immediately.", contains_url: "No", threat_type: "Phishing", source: "Call" },
+  { message_text: "Your Netflix subscription has expired. Update payment information here: https://netflix-update-billing.com", contains_url: "Yes", threat_type: "Phishing", source: "SMS" },
+  { message_text: "Invest in Crypto now and get 500% returns in 1 day! Send coins to this address.", contains_url: "No", threat_type: "Spam", source: "Call" },
+  { message_text: "Don't forget to buy milk on your way home.", contains_url: "No", threat_type: "Safe", source: "SMS" },
+  { message_text: "Windows Defender alert: Virus detected. Call 1-800-FAKE-SUPPORT immedately.", contains_url: "No", threat_type: "Malware", source: "Call" },
+  { message_text: "See this funny video of a cat falling over! http://bit.ly/funnycatvid123", contains_url: "Yes", threat_type: "Spam", source: "App" },
+  { message_text: "Please review the attached document for the Q3 financial report.", contains_url: "No", threat_type: "Safe", source: "App" },
+  { message_text: "Claim your IRS tax refund of $1400. Fill out this form: https://irs-refund-claim.gov.phish.com", contains_url: "Yes", threat_type: "Phishing", source: "SMS" },
+  { message_text: "Is this your photo? I found it online www.pic-stealer-site.com/img321", contains_url: "Yes", threat_type: "Malware", source: "App" },
+  { message_text: "Get a free iPhone 15! Just pay for shipping. Visit http://free-iphone-scam.net", contains_url: "Yes", threat_type: "Spam", source: "SMS" },
+  { message_text: "Happy Birthday! Hope you have a great day.", contains_url: "No", threat_type: "Safe", source: "SMS" },
+  { message_text: "Update your WhatsApp to the new Gold version! Link: http://wa-gold-update.com", contains_url: "Yes", threat_type: "Malware", source: "SMS" },
+  { message_text: "Can you send me the presentation slides?", contains_url: "No", threat_type: "Safe", source: "App" }
+];
