@@ -67,3 +67,63 @@ AI-driven insights such as:
 ---
 
 ## 📂 Project Structure
+cyberguard/
+│── src/
+│ ├── components/
+│ │ ├── Charts/
+│ │ ├── DataTable.jsx
+│ │ ├── Insights.jsx
+│ │ └── DashboardOverview.jsx
+│ ├── utils/
+│ │ ├── dataProcessor.js
+│ │ └── urlDetector.js
+│ ├── data/
+│ │ └── sampleDataset.js
+│ └── App.jsx
+│
+│── public/
+│── README.md
+│── package.json
+
+---
+
+## ⚙️ How It Works
+
+1. Upload or load dataset  
+2. Data is cleaned and processed  
+3. URL detection & keyword analysis applied  
+4. Risk score calculated  
+5. Data visualized and insights generated  
+
+---
+
+## 🧪 Verification
+
+- ✔ Risk score correctly computed (0–100)  
+- ✔ URL vs Non-URL comparison working  
+- ✔ CSV export functioning  
+- ✔ Insights dynamically generated  
+
+---
+
+## 📌 Future Enhancements
+- Machine Learning-based threat prediction  
+- Real-time SMS/URL scanning  
+- Backend integration (Node.js / Python)  
+- Deployment with live API  
+
+---
+
+## 🙌 Contribution
+Feel free to fork, improve, and contribute to this project.
+
+---
+
+## 📎 Conclusion
+This project demonstrates end-to-end data analysis, combining:
+- Data processing  
+- Risk evaluation  
+- Visualization  
+- Insight generation  
+
+It provides a complete cybersecurity analytics workflow.
